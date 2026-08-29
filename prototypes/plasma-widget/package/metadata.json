@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Authors": [{"Name": "Linux Arctis Manager contributors"}],
+    "Category": "System Information",
+    "Description": "Plasma 6 popup prototype for Linux Arctis Manager v3",
+    "Icon": "arctis-manager",
+    "Id": "org.linuxarctismanager.prototype",
+    "Name": "Arctis Manager Prototype",
+    "Version": "0.1"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPackageStructure": "Plasma/Applet"
+}
